@@ -1,0 +1,64 @@
+{
+  "revenue": {
+    "monthly": [42500, 38900, 51200, 47800, 55100, 62300, 58700, 71200, 68400, 74500, 82100, 95300],
+    "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "total": 748000,
+    "growth": 12.5
+  },
+  "orders": {
+    "total": 1234,
+    "growth": 8.2,
+    "byStatus": {
+      "Pending": 45,
+      "Processing": 78,
+      "Shipped": 156,
+      "Delivered": 892,
+      "Cancelled": 63
+    }
+  },
+  "users": {
+    "total": 5678,
+    "growth": 15.3,
+    "newThisMonth": 342,
+    "active": 4231
+  },
+  "products": {
+    "total": 156,
+    "lowStock": 12,
+    "outOfStock": 3
+  },
+  "categoryDistribution": [
+    { "category": "Smartphones", "percentage": 28, "revenue": 209440, "color": "#3b82f6" },
+    { "category": "Laptops", "percentage": 24, "revenue": 179520, "color": "#8b5cf6" },
+    { "category": "Monitors", "percentage": 12, "revenue": 89760, "color": "#06b6d4" },
+    { "category": "Audio", "percentage": 10, "revenue": 74800, "color": "#f59e0b" },
+    { "category": "Accessories", "percentage": 9, "revenue": 67320, "color": "#10b981" },
+    { "category": "Networking", "percentage": 7, "revenue": 52360, "color": "#ef4444" },
+    { "category": "Software", "percentage": 5, "revenue": 37400, "color": "#ec4899" },
+    { "category": "Others", "percentage": 5, "revenue": 37400, "color": "#64748b" }
+  ],
+  "topProducts": [
+    { "id": 1, "name": "iPhone 15 Pro Max", "sales": 124, "revenue": 148798.76, "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=100&h=100&fit=crop" },
+    { "id": 10, "name": "AirPods Pro 2nd Gen", "sales": 156, "revenue": 38998.44, "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=100&h=100&fit=crop" },
+    { "id": 6, "name": "Sony WH-1000XM5", "sales": 98, "revenue": 34299.02, "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=100&h=100&fit=crop" },
+    { "id": 4, "name": "Dell XPS 15", "sales": 45, "revenue": 80999.55, "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=100&h=100&fit=crop" },
+    { "id": 17, "name": "Dell UltraSharp 27\" 4K", "sales": 67, "revenue": 41539.33, "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=100&h=100&fit=crop" },
+    { "id": 20, "name": "Ubiquiti UniFi Dream Router", "sales": 89, "revenue": 17799.11, "image": "https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=100&h=100&fit=crop" }
+  ],
+  "dailyVisitors": {
+    "last7days": [1245, 1389, 1567, 1234, 1678, 1890, 2012],
+    "labels": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "avgPerDay": 1573
+  },
+  "conversionRate": 3.8,
+  "avgOrderValue": 285.50,
+  "returnRate": 2.1,
+  "recentActivity": [
+    { "type": "order", "message": "New order #NTH-F7G8H9 placed by John Doe", "time": "2 min ago" },
+    { "type": "user", "message": "New user registration: Sarah Parker", "time": "15 min ago" },
+    { "type": "product", "message": "Low stock alert: ASUS ProArt PA32UCG (5 remaining)", "time": "1 hour ago" },
+    { "type": "review", "message": "5-star review on iPhone 15 Pro Max by Alex T.", "time": "2 hours ago" },
+    { "type": "order", "message": "Order #NTH-A2B3C4 shipped via FedEx", "time": "3 hours ago" },
+    { "type": "product", "message": "New product added: Samsung T7 Shield SSD", "time": "5 hours ago" }
+  ]
+}
